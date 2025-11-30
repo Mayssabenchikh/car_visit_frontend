@@ -1,0 +1,25 @@
+.calendar-container {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-container .fc {
+  font-family: inherit;
+}
+
+.calendar-container .fc-button-primary {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+}
+
+.calendar-container .fc-button-primary:hover {
+  background-color: var(--primary-red) !important;
+  border-color: var(--primary-red) !important;
+}
+
+.calendar-container .fc-event {
+  cursor: pointer;
+}
+
